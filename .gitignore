@@ -1,47 +1,34 @@
 # =====================
-# Visual Studio Code
+# Archivos compilados y temporales
 # =====================
-.vscode/
-*.code-workspace
-
-# =====================
-# Java
-# =====================
-# Archivos compilados
 *.class
-
-# Archivos empaquetados
-*.jar
-*.war
-*.ear
-
-# Directorios de salida
-bin/
-build/
-target/
-
-# Archivos de configuración del IDE
-*.iml
-.idea/
-
-# =====================
-# Maven
-# =====================
-# Carpetas generadas por Maven
-target/
-# Repositorios locales de Maven
-/.mvn/
-
-# =====================
-# Logs y archivos temporales
-# =====================
 *.log
 *.tmp
 *.swp
 *.DS_Store
 
 # =====================
-# Otros
+# Maven
 # =====================
-# Archivos de configuración específicos del sistema
-*.class
+target/
+# Carpeta de wrapper de Maven si existiera
+/.mvn/wrapper/maven-wrapper.jar
+
+# =====================
+# Archivos empaquetados
+# =====================
+*.jar
+*.war
+*.ear
+
+# =====================
+# Visual Studio Code
+# =====================
+# Ignorar configuraciones locales de usuario, pero mantener settings del proyecto
+.vscode/*
+
+# =====================
+# IDEs
+# =====================
+*.iml
+.idea/
