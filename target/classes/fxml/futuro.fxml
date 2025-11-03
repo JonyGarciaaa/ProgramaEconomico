@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+<VBox alignment="CENTER" spacing="10" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.controller.FuturoController"
+      style="-fx-background-color: linear-gradient(to bottom, #fff3e0, #ffe0b2); -fx-padding: 30;">
+    <Label text="Valor Futuro 💸" style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+    <TextField fx:id="txtValorPresente" promptText="Valor Presente (VP)"/>
+    <TextField fx:id="txtTasa" promptText="Tasa de Interés (%)"/>
+    <TextField fx:id="txtTiempo" promptText="Tiempo (años)"/>
+    <Button text="Calcular" onAction="#calcular"/>
+    <Label fx:id="lblResultado" style="-fx-font-size: 16px; -fx-text-fill: #ef6c00;"/>
+    <Button text="⬅ Volver" onAction="#volver"/>
+</VBox>

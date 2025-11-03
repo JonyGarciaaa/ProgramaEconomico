@@ -1,0 +1,47 @@
+# =====================
+# Visual Studio Code
+# =====================
+.vscode/
+*.code-workspace
+
+# =====================
+# Java
+# =====================
+# Archivos compilados
+*.class
+
+# Archivos empaquetados
+*.jar
+*.war
+*.ear
+
+# Directorios de salida
+bin/
+build/
+target/
+
+# Archivos de configuración del IDE
+*.iml
+.idea/
+
+# =====================
+# Maven
+# =====================
+# Carpetas generadas por Maven
+target/
+# Repositorios locales de Maven
+/.mvn/
+
+# =====================
+# Logs y archivos temporales
+# =====================
+*.log
+*.tmp
+*.swp
+*.DS_Store
+
+# =====================
+# Otros
+# =====================
+# Archivos de configuración específicos del sistema
+*.class

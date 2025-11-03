@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+<VBox alignment="CENTER" spacing="25" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.controller.BienvenidaController"
+      style="-fx-background-color: linear-gradient(to bottom, #bbdefb, #64b5f6); -fx-padding: 40;">
+    <Label text="💰 Bienvenido a la Calculadora Económica FX"
+           style="-fx-font-size: 26px; -fx-text-fill: #0d47a1; -fx-font-weight: bold;"/>
+    <Button fx:id="btnContinuar" text="Comenzar ▶"
+            style="-fx-background-color: #1976d2; -fx-text-fill: white; -fx-font-size: 18px; -fx-padding: 10 20;"/>
+</VBox>
