@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.controller.MenuController"
+            style="-fx-background-color: linear-gradient(to bottom, #e3f2fd, #bbdefb); -fx-padding: 20;">
+
+    <center>
+        <ScrollPane fitToWidth="true">
+            <VBox spacing="10" alignment="CENTER">
+                <Label text="Menú Principal" style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #0d47a1;"/>
+                <Button fx:id="btnSimple" text="Interés Simple" style="-fx-font-size: 16px;"/>
+                <Button fx:id="btnCompuesto" text="Interés Compuesto" style="-fx-font-size: 16px;"/>
+                <Button fx:id="btnFuturo" text="Valor Futuro" style="-fx-font-size: 16px;"/>
+                <Button fx:id="btnValorPresente" text="Valor Presente" style="-fx-font-size: 16px;"/>
+                <Button fx:id="btnAnualidad" text="Anualidades" style="-fx-font-size: 16px;"/>
+                <Button fx:id="btnGradGeo" text="Gradiente Geométrico" style="-fx-font-size: 16px;"/>
+                <Button fx:id="btnVAN" text="VAN" style="-fx-font-size: 16px;"/>
+                <Button fx:id="btnTIR" text="TIR" style="-fx-font-size: 16px;"/>
+                <Button fx:id="btnTIRInc" text="TIR Incremental" style="-fx-font-size: 16px;"/>
+                <Button fx:id="btnTIRMul" text="TIR Múltiple" style="-fx-font-size: 16px;"/>
+                <Button fx:id="btnCostoCap" text="Costo Capitalizado" style="-fx-font-size: 16px;"/>
+                <Button fx:id="btnValorAnual" text="Valor Anual" style="-fx-font-size: 16px;"/>
+                <Button fx:id="btnBonos" text="Valuación de Bonos" style="-fx-font-size: 16px;"/>
+                <Button fx:id="btnBC" text="Análisis Beneficio / Costo" style="-fx-font-size: 16px;"/>
+            </VBox>
+        </ScrollPane>
+    </center>
+
+    <bottom>
+        <Button fx:id="btnAyuda" text="Ayuda / Teoría" style="-fx-font-size: 16px; -fx-padding: 10; -fx-background-color: #0d47a1; -fx-text-fill: white;" BorderPane.alignment="CENTER"/>
+    </bottom>
+</BorderPane>

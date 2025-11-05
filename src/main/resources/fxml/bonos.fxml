@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+<VBox spacing="15" alignment="CENTER" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.controller.ValuacionBonosController"
+      style="-fx-padding: 30; -fx-background-color: linear-gradient(to bottom, #e3f2fd, #bbdefb);">
+    <Label text="Valuación de Bonos" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #0d47a1;"/>
+    <TextField fx:id="txtValorNominal" promptText="Valor Nominal"/>
+    <TextField fx:id="txtTasaCupon" promptText="Tasa Cupón (decimal)"/>
+    <TextField fx:id="txtTasaMercado" promptText="Tasa Mercado (decimal)"/>
+    <TextField fx:id="txtPeriodos" promptText="Número de Periodos"/>
+    <Button fx:id="btnCalcular" text="Calcular"/>
+    <Label fx:id="lblResultado"/>
+    <Button fx:id="btnVolver" text="Volver al Menú"/>
+</VBox>

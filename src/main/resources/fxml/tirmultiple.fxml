@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+<VBox spacing="15" alignment="CENTER" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.controller.TIRMúltipleController"
+      style="-fx-padding: 30; -fx-background-color: linear-gradient(to bottom, #e3f2fd, #bbdefb);">
+    <Label text="TIR Múltiple" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #0d47a1;"/>
+    <TextField fx:id="txtFlujos" promptText="Flujos separados por coma"/>
+    <Button fx:id="btnCalcular" text="Calcular"/>
+    <Label fx:id="lblResultado"/>
+    <Button fx:id="btnVolver" text="Volver al Menú"/>
+</VBox>

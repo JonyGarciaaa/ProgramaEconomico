@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+<VBox alignment="CENTER" spacing="10" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.controller.CompuestoController"
+      style="-fx-background-color: linear-gradient(to bottom, #e8f5e9, #c8e6c9); -fx-padding: 30;">
+    <Label text="Interés Compuesto 📈" style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+    <TextField fx:id="txtCapital" promptText="Capital (C)"/>
+    <TextField fx:id="txtTasa" promptText="Tasa de Interés (%)"/>
+    <TextField fx:id="txtTiempo" promptText="Tiempo (años)"/>
+    <Button text="Calcular" onAction="#calcular"/>
+    <Label fx:id="lblResultado" style="-fx-font-size: 16px; -fx-text-fill: #2e7d32;"/>
+    <Button text="⬅ Volver" onAction="#volver"/>
+</VBox>

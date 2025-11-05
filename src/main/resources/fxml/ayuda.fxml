@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.controller.AyudaController"
+            style="-fx-background-color: linear-gradient(to bottom, #e3f2fd, #bbdefb); -fx-padding: 20;">
+    
+    <center>
+        <ScrollPane fitToWidth="true">
+            <VBox spacing="12" alignment="TOP_LEFT">
+                <Label text="📘 Teoría Económica"
+                       style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #0d47a1;"/>
+
+                <Label text="INTERÉS SIMPLE:" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                <Label wrapText="true"
+                       text="Se calcula solo sobre el capital inicial durante cada periodo. Fórmula: I = C × i × t"/>
+
+                <Separator/>
+
+                <Label text="INTERÉS COMPUESTO:" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                <Label wrapText="true"
+                       text="El interés se calcula sobre el capital inicial más los intereses acumulados. Fórmula: M = C × (1 + i)^t"/>
+
+                <Separator/>
+
+                <Label text="VALOR FUTURO:" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                <Label wrapText="true"
+                       text="Permite conocer cuánto valdrá un monto invertido hoy en el futuro. Fórmula: VF = VP × (1 + i)^t"/>
+
+                <Separator/>
+
+                <Label text="VALOR PRESENTE:" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                <Label wrapText="true"
+                       text="Indica cuánto vale hoy una cantidad futura descontada a una tasa de interés. Fórmula: VP = VF / (1 + i)^t"/>
+
+                <Separator/>
+
+                <Label text="ANUALIDADES:" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                <Label wrapText="true"
+                       text="Pagos iguales a intervalos regulares. Fórmulas: VF = R * ((1 + i)^n - 1)/i  y  VP = R * (1 - (1 + i)^-n)/i"/>
+
+                <Separator/>
+
+                <Label text="GRADIENTE ARITMÉTICO:" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                <Label wrapText="true"
+                       text="Pagos que aumentan o disminuyen en una cantidad constante cada periodo."/>
+
+                <Separator/>
+
+                <Label text="GRADIENTE GEOMÉTRICO:" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                <Label wrapText="true"
+                       text="Pagos que crecen o decrecen por un factor constante g cada periodo."/>
+
+                <Separator/>
+
+                <Label text="VALOR ANUAL (VA):" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                <Label wrapText="true"
+                       text="Convierte un flujo total de dinero a su equivalente anual constante."/>
+
+                <Separator/>
+
+                <Label text="COSTO CAPITALIZADO:" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                <Label wrapText="true"
+                       text="Se utiliza para evaluar proyectos de duración infinita. Fórmula: Cc = VP + A/i"/>
+
+                <Separator/>
+
+                <Label text="VAN (VALOR ACTUAL NETO):" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                <Label wrapText="true"
+                       text="Permite determinar el valor presente de los flujos descontados. Fórmula: VAN = Σ(Flujo_t / (1 + i)^t) - Inversión"/>
+
+                <Separator/>
+
+                <Label text="TIR (TASA INTERNA DE RETORNO):" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                <Label wrapText="true"
+                       text="Es la tasa que hace que el VAN sea igual a cero."/>
+
+                <Separator/>
+
+                <Label text="TIR INCREMENTAL:" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                <Label wrapText="true"
+                       text="Compara dos proyectos mediante sus diferencias de inversión y flujo."/>
+
+                <Separator/>
+
+                <Label text="TIR MÚLTIPLE:" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                <Label wrapText="true"
+                       text="Ocurre cuando hay más de un cambio de signo en los flujos de caja."/>
+
+                <Separator/>
+
+                <Label text="VALUACIÓN DE BONOS:" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                <Label wrapText="true"
+                       text="Determina el valor presente de los pagos de cupón más el valor nominal descontado."/>
+
+                <Separator/>
+
+                <Label text="ANÁLISIS BENEFICIO / COSTO:" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                <Label wrapText="true"
+                       text="Relaciona los beneficios y costos actualizados de un proyecto. Si B/C > 1, es rentable."/>
+
+            </VBox>
+        </ScrollPane>
+    </center>
+
+    <bottom>
+        <Button text="Regresar al Menú"
+                onAction="#regresarMenu"
+                style="-fx-font-size: 16px; -fx-padding: 10; -fx-background-color: #0d47a1; -fx-text-fill: white;"
+                BorderPane.alignment="CENTER"/>
+    </bottom>
+</BorderPane>

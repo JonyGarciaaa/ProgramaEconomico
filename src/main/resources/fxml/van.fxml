@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+
+<VBox spacing="15" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.controller.VANController"
+      style="-fx-padding: 30; -fx-background-color: linear-gradient(to bottom, #e3f2fd, #bbdefb);">
+
+    <Label text="Valor Actual Neto (VAN)" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #0d47a1;"/>
+
+    <TextField fx:id="txtInversion" promptText="Inversión inicial"/>
+    <TextField fx:id="txtFlujos" promptText="Flujos separados por coma"/>
+    <TextField fx:id="txtTasa" promptText="Tasa de descuento (decimal)"/>
+
+    <Button text="Calcular VAN" onAction="#calcularVAN"/>
+    <Label fx:id="lblResultado" text="Resultado"/>
+
+    <Button text="Volver al Menú" onAction="#volver"/>
+
+</VBox>

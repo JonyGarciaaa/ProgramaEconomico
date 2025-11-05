@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+<VBox spacing="15" alignment="CENTER" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.controller.AnalisisBCController"
+      style="-fx-padding: 30; -fx-background-color: linear-gradient(to bottom, #e3f2fd, #bbdefb);">
+    <Label text="Análisis Beneficio / Costo" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #0d47a1;"/>
+    <TextField fx:id="txtBeneficios" promptText="Beneficios"/>
+    <TextField fx:id="txtCostos" promptText="Costos"/>
+    <Button fx:id="btnCalcular" text="Calcular"/>
+    <Label fx:id="lblResultado"/>
+    <Button fx:id="btnVolver" text="Volver al Menú"/>
+</VBox>

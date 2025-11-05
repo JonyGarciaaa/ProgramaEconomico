@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+
+<VBox spacing="15" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.controller.ValorPresenteController"
+      style="-fx-padding: 30; -fx-background-color: linear-gradient(to bottom, #e3f2fd, #bbdefb);">
+
+    <Label text="Valor Presente"
+           style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #0d47a1;"/>
+
+    <TextField fx:id="tfFuturo" promptText="Monto Futuro"/>
+    <TextField fx:id="tfTasa" promptText="Tasa (decimal)"/>
+    <TextField fx:id="tfPeriodos" promptText="Número de periodos"/>
+
+    <Button text="Calcular" onAction="#calcularVP"
+            style="-fx-font-size: 14px; -fx-background-color: #1976d2; -fx-text-fill: white;"/>
+
+    <Label fx:id="lbResultado" text="Resultado"/>
+
+    <Button text="Volver al Menú" onAction="#volver"
+            style="-fx-font-size: 14px; -fx-background-color: #0d47a1; -fx-text-fill: white;"/>
+
+</VBox>

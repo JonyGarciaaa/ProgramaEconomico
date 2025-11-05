@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+
+<VBox spacing="15" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.controller.GradientesController"
+      style="-fx-padding: 30; -fx-background-color: linear-gradient(to bottom, #e3f2fd, #bbdefb);">
+
+    <Label text="Gradiente Aritmético"
+           style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #0d47a1;" />
+
+    <TextField fx:id="tfGradiente"
+               promptText="Gradiente"
+               style="-fx-pref-width: 250; -fx-font-size: 14px;"/>
+
+    <TextField fx:id="tfTasa"
+               promptText="Tasa (decimal)"
+               style="-fx-pref-width: 250; -fx-font-size: 14px;"/>
+
+    <TextField fx:id="tfPeriodos"
+               promptText="Número de periodos"
+               style="-fx-pref-width: 250; -fx-font-size: 14px;"/>
+
+    <Button text="Calcular"
+            onAction="#calcularGradiente"
+            style="-fx-background-color: #1976d2; -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 8;"/>
+
+    <Label fx:id="lbResultado"
+           text="Resultado"
+           style="-fx-font-size: 16px; -fx-text-fill: #0d47a1;"/>
+
+    <Button fx:id="btnVolver"
+            text="Volver al Menú"
+            onAction="#volver"
+            style="-fx-background-color: #64b5f6; -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 8;"/>
+
+</VBox>
